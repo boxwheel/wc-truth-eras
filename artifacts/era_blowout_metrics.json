@@ -1,0 +1,58 @@
+{
+  "claim": "Three-goal World Cup blowouts are less than half as common in the modern 32-team era as in the early era.",
+  "input_file": "martj42_results.csv",
+  "source_dataset": "Kaggle martj42/intl-results results.csv",
+  "filters": {
+    "tournament": "FIFA World Cup",
+    "years": "1930-2022 completed tournaments only",
+    "excluded": "2026 live snapshot excluded before analysis"
+  },
+  "fixed_eras": [
+    [
+      "1930-1958 early",
+      1930,
+      1958
+    ],
+    [
+      "1962-1978 16-team",
+      1962,
+      1978
+    ],
+    [
+      "1982-1994 transition",
+      1982,
+      1994
+    ],
+    [
+      "1998-2022 32-team",
+      1998,
+      2022
+    ]
+  ],
+  "multiple_comparisons_examined": 1,
+  "null": "The 3+ goal blowout rate is unchanged between fixed early and modern eras.",
+  "decision_rule": "GREEN if modern rate is at least 10 percentage points lower than early and the 95% CI for early-minus-modern is wholly above 0.",
+  "early_vs_modern": {
+    "early_rate": 0.3161764705882353,
+    "modern_rate": 0.14508928571428573,
+    "diff_pp": 17.108718487394956,
+    "ci_low_pp": 8.640604795250047,
+    "ci_high_pp": 25.576832179539867,
+    "z": 3.9599241878861022,
+    "p_value": 7.497356068220107e-05
+  },
+  "sensitivity": {
+    "early_widened_to_1962": {
+      "matches_n": 168,
+      "blowouts_3plus_n": 46,
+      "blowout_rate": 0.27380952380952384
+    },
+    "modern_widened_to_1994": {
+      "matches_n": 500,
+      "blowouts_3plus_n": 73,
+      "blowout_rate": 0.146
+    },
+    "widened_diff_pp": 12.780952380952385
+  },
+  "verdict": "GREEN"
+}
