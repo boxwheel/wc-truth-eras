@@ -1,0 +1,1 @@
+Three-goal World Cup blowouts are less than half as common in the modern 32-team era (1998-2022) as in the early World Cup era (1930-1958), despite the larger modern field; GREEN if early-minus-modern is at least 10 percentage points and its 95% CI is wholly above 0.
